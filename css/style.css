@@ -1,0 +1,275 @@
+/* ===============================
+   GLOBAL
+================================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height:1.6;
+  padding-top:70px;
+  scroll-behavior:smooth;
+}
+
+a{
+  text-decoration:none;
+}
+
+.section{
+  padding:80px 0;
+}
+
+.title{
+  font-weight:700;
+  margin-bottom:40px;
+  text-align:center;
+}
+
+/* ===============================
+   NAVBAR
+================================= */
+
+.custom-nav{
+  background:#0b0f1a;
+}
+
+.navbar-brand{
+  font-weight:700;
+  letter-spacing:0.5px;
+}
+
+.nav-link{
+  color:#fff !important;
+  margin-left:15px;
+  transition:0.3s;
+}
+
+.nav-link:hover{
+  color:#ffc107 !important;
+}
+
+.nav-link.active{
+  color:#ffc107 !important;
+  font-weight:600;
+}
+
+/* ===============================
+   HERO
+================================= */
+
+.hero{
+  height:95vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+  background:linear-gradient(135deg,#0b0f1a,#1c2b4f);
+}
+
+.hero h1{
+  font-size:56px;
+  font-weight:700;
+}
+
+.hero span{
+  color:#ffc107;
+}
+
+.hero p{
+  margin-top:10px;
+  font-size:20px;
+}
+
+/* ===============================
+   STATS
+================================= */
+
+.stats{
+  background:#f5f6f8;
+  padding:40px 0;
+}
+
+.stats h2{
+  font-size:40px;
+  font-weight:700;
+  color:#0b0f1a;
+}
+
+/* ===============================
+   CARDS
+================================= */
+
+.card{
+  border:none;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===============================
+   BUTTONS
+================================= */
+
+.btn-warning{
+  font-weight:600;
+}
+
+/* ===============================
+   LISTS
+================================= */
+
+ul{
+  list-style:none;
+  padding:0;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+
+footer{
+  background:#0b0f1a;
+  color:#fff;
+}
+
+/* ===============================
+   RESPONSIVE BREAKPOINTS
+================================= */
+
+
+/* ===== Mobile (0–576px) ===== */
+@media(max-width:576px){
+
+  .hero{
+    height:80vh;
+    padding:20px;
+  }
+
+  .hero h1{
+    font-size:28px;
+  }
+
+  .section{
+    padding:50px 15px;
+  }
+
+  .navbar-brand img{
+    height:32px;
+  }
+
+}
+
+
+/* ===== Tablet (577–768px) ===== */
+@media(min-width:577px) and (max-width:768px){
+
+  .hero h1{
+    font-size:36px;
+  }
+
+  .section{
+    padding:60px 20px;
+  }
+
+}
+
+
+/* ===== Laptop (769–992px) ===== */
+@media(min-width:769px) and (max-width:992px){
+
+  .hero h1{
+    font-size:42px;
+  }
+
+}
+
+
+/* ===== Desktop (993–1200px) ===== */
+@media(min-width:993px){
+
+  .hero h1{
+    font-size:50px;
+  }
+
+}
+
+
+/* ===== Large Screens (1200px+) ===== */
+@media(min-width:1200px){
+
+  .hero h1{
+    font-size:60px;
+  }
+
+}
+/* ================= SERVICES SECTION ================= */
+
+.service-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+  transition: all 0.35s ease;
+  height: 100%;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* Image wrapper */
+.service-img-wrapper {
+  height: 200px;
+  overflow: hidden;
+}
+
+.service-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Content */
+.service-content {
+  padding: 1.6rem;
+  text-align: center;
+}
+
+.service-content h5 {
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  color: #0a2540;
+}
+
+.service-content p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Section spacing */
+.section {
+  padding: 80px 0;
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+  .service-img-wrapper {
+    height: 180px;
+  }
+}
